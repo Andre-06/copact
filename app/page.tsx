@@ -19,9 +19,9 @@ export default function Home() {
               <Image 
                 src="/Logo.png" 
                 alt="COPACT Logo" 
-                width={500} 
-                height={128}
-                className="object-contain"
+                width={150}
+                height={150}
+                className="aspect-square rounded-full object-cover overflow-hidden"
                 priority
               />
             </div>
@@ -33,7 +33,7 @@ export default function Home() {
               <Image 
                 src="/Copact.png" 
                 alt="COPACT Logo" 
-                width={500} 
+                width={500}
                 height={128}
                 className="object-contain"
                 priority
@@ -149,7 +149,7 @@ export default function Home() {
             <span className="text-[#8b0000]">🏆 FUNIL DE BREJA</span>
           </div>
           <div className="mt-8 text-gray-400">
-  <p>© 2025 COPA CT - Todos os direitos <span className="text-[#8b0000]">NÃO</span> reservados</p>
+  <p>© 2026 COPA CT - Todos os direitos <span className="text-[#8b0000]">NÃO</span> reservados</p>
 </div>
         </div>
       </div>
