@@ -149,9 +149,6 @@ export default function Home() {
           <div className="text-2xl sm:text-4xl font-bold mb-4">
             <span className="text-white">COPA CT</span>
           </div>
-          <p className="text-xs sm:text-base text-gray-300 mb-3 leading-relaxed">
-            Vamos ter competição de Flip Cup, Sopa Russa, Truco, Cup Castle e Funil de Breja 🎯
-          </p>
           <p className="text-gray-300 text-xs sm:text-base md:text-lg mb-6 leading-relaxed">
             Depois que começa NÃO PARA
           </p>
