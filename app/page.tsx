@@ -17,10 +17,10 @@ export default function Home() {
           <div className="mb-1 flex justify-center">
             <div className="p-1">
               <Image 
-                src="/Logo.png" 
+                src="/Foto Perfil.png"
                 alt="COPACT Logo" 
-                width={150}
-                height={150}
+                width={300}
+                height={300}
                 className="aspect-square rounded-full object-cover overflow-hidden"
                 priority
               />
@@ -31,10 +31,10 @@ export default function Home() {
             <div className="text-6xl">🏆</div>
             <div className="p-2 ">
               <Image 
-                src="/Copact.png" 
+                src="/copact-20.png"
                 alt="COPACT Logo" 
-                width={500}
-                height={128}
+                width={400}
+                height={200}
                 className="object-contain"
                 priority
               />
@@ -140,11 +140,12 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-4 text-center">
           <div className="text-4xl font-bold mb-4">
             <span className="text-white">COPA CT</span>
-          </div>
+          </div>Vamos ter competição de , Sopa russa, Truco, 🎯
           <p className="text-gray-300 text-lg mb-6">Depois que começa NÃO PARA</p>
-          <div className="flex justify-center gap-8 mt-6 text-lg font-semibold">
+          <div className="flex justify-center gap-3 mt-6 text-lg font-semibold">
             <span className="text-white">⚽ FLIP CUP</span>
-            <span className="text-[#8b0000]">🏀 REBREJAMENTO</span>
+            <span className="text-[#8b0000]">🥣 SOPA RUSSA</span>
+            <span className="text-[#8b0000]">♣️ TRUCO</span>
             <span className="text-white">🎯 CUP CASTLE</span>
             <span className="text-[#8b0000]">🏆 FUNIL DE BREJA</span>
           </div>
